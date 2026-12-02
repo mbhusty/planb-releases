@@ -1,34 +1,29 @@
 {
-  "version": "3.0.9",
-  "versionCode": 60,
-  "tag": "v3.0.9",
-  "publishedAt": "2026-11-24T10:17:17.742Z",
+  "version": "3.1.0",
+  "versionCode": 67,
+  "tag": "v3.1.0",
+  "publishedAt": "2026-12-02T09:46:18.634Z",
   "channels": [
     "Android APK",
     "iOS App Store"
   ],
   "notes": {
     "Added": [
-      "**The race chat is for signed-in users.** A live room shows its feed behind a sign-in prompt when you are not signed in. Posting needs an account.",
-      "**A real circuit map.** The circuit sheet draws the track from its actual layout, with every corner numbered, the start line and the direction of travel. Famous corners carry their names: Eau Rouge, Parabolica, 130R.",
-      "**A themed app icon on Android.** The PlanB icon takes your launcher's shape and, with themed icons on, follows your wallpaper colours.",
-      "**A podium on top of results.** Every session result and the race dashboard open with the top three."
+      "**The chat opens between seasons.** An off-season room opens for car launches, driver news and winter testing, so the Chat tab is more than a countdown until March."
     ],
     "Changed": [
-      "**The next session, counted down.** Upcoming sessions on the schedule are easier to read, and the next one shows a countdown.",
-      "**Qualifying times.** Q1, Q2 and Q3 show under the podium drivers and in every row of the qualifying results.",
-      "**Podium names.** The podium bands carry the full name, given name and surname.",
-      "**Gap in the standings.** Each driver and team shows the gap to the place ahead under their points; the leader shows Points.",
-      "**Pull to refresh on Android** shows the start lights, as it does on iOS.",
-      "**Widgets** on iOS and Android take the poster look of the prediction screen.",
-      "**The circuit sheet** shows last year's pole lap time beside the pole sitter, on a band in their team colour, with the race winner under it. Corners, laps and the pit stop sit in one row of figures; the circuit type moved under the name.",
-      "**One look across the app.** The race dashboard, live timing, predictions, the player profile and settings now draw their cards, type and press feedback from the same shared components."
+      "**A new race chat.** Messages, the keyboard and the composer move to a chat library built for this, so the feed no longer jumps when the keyboard opens, a message arrives or the field grows.",
+      "**Hold a message for a menu beside your finger.** Reactions sit on top; reply, mention, view profile, report and block are one tap away.",
+      "**Swipe right to reply, tap a quote to jump to it.** The message you jump to flashes, and your own messages always scroll into view when sent.",
+      "**A message that fails to send keeps its text.** Retry it, or remove it to get the text back in the field.",
+      "**The Live Activity in the widgets' look (iOS).** The race on the Lock Screen gets the poster band of the Next Race widget, and the band takes the colour of the flag: yellow under a safety car, red under a red flag, a chequered strip at the finish.",
+      "**Smoother sheets and tab bar.** Every bottom sheet moves to a new sheet library, and the tab bar collapses without dropping frames."
     ],
     "Fixed": [],
     "Removed": []
   },
-  "apkUrl": "https://github.com/mbhusty/planb-releases/releases/download/v3.0.9/PlanB-android.apk",
-  "sizeBytes": 112077872,
-  "sha256": "a6cf8530ca66a182d4484f11cc37b8efe2e109f6abcd18ca10fc4b6875ade25c",
+  "apkUrl": "https://github.com/mbhusty/planb-releases/releases/download/v3.1.0/PlanB-android.apk",
+  "sizeBytes": 118725221,
+  "sha256": "46ca2ef7eb742885fd30bfee4116f5adf1caab4d2f403e394e9c7d84f6599f9e",
   "signingSha1": "e0582767e194f362f1c47aa4a4f7e80a0b6ce37b"
 }
