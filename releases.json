@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-11-24T10:17:17.742Z",
+  "generatedAt": "2026-12-02T09:46:18.634Z",
   "releases": [
+    {
+      "version": "3.1.0",
+      "versionCode": 67,
+      "tag": "v3.1.0",
+      "publishedAt": "2026-12-02T09:46:18.634Z",
+      "channels": [
+        "Android APK",
+        "iOS App Store"
+      ],
+      "notes": {
+        "Added": [
+          "**The chat opens between seasons.** An off-season room opens for car launches, driver news and winter testing, so the Chat tab is more than a countdown until March."
+        ],
+        "Changed": [
+          "**A new race chat.** Messages, the keyboard and the composer move to a chat library built for this, so the feed no longer jumps when the keyboard opens, a message arrives or the field grows.",
+          "**Hold a message for a menu beside your finger.** Reactions sit on top; reply, mention, view profile, report and block are one tap away.",
+          "**Swipe right to reply, tap a quote to jump to it.** The message you jump to flashes, and your own messages always scroll into view when sent.",
+          "**A message that fails to send keeps its text.** Retry it, or remove it to get the text back in the field.",
+          "**The Live Activity in the widgets' look (iOS).** The race on the Lock Screen gets the poster band of the Next Race widget, and the band takes the colour of the flag: yellow under a safety car, red under a red flag, a chequered strip at the finish.",
+          "**Smoother sheets and tab bar.** Every bottom sheet moves to a new sheet library, and the tab bar collapses without dropping frames."
+        ],
+        "Fixed": [],
+        "Removed": []
+      },
+      "apkUrl": "https://github.com/mbhusty/planb-releases/releases/download/v3.1.0/PlanB-android.apk",
+      "sizeBytes": 118725221,
+      "sha256": "46ca2ef7eb742885fd30bfee4116f5adf1caab4d2f403e394e9c7d84f6599f9e",
+      "signingSha1": "e0582767e194f362f1c47aa4a4f7e80a0b6ce37b"
+    },
     {
       "version": "3.0.9",
       "versionCode": 60,
