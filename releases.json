@@ -1,6 +1,43 @@
 {
-  "generatedAt": "2026-12-02T09:46:18.634Z",
+  "generatedAt": "2026-12-19T10:29:38.546Z",
   "releases": [
+    {
+      "version": "3.2.0",
+      "versionCode": 78,
+      "tag": "v3.2.0",
+      "publishedAt": "2026-12-19T10:29:38.546Z",
+      "channels": [
+        "Android APK",
+        "iOS App Store"
+      ],
+      "notes": {
+        "Added": [
+          "**The 2027 calendar is already here.** Pick 2027 under Season in Settings to see all 24 rounds, Portimão and Istanbul included. On 1 January the app moves to the new season by itself. Until the first race, Drivers and Teams say when the season starts and open the 2026 standings in one tap, instead of an error.",
+          "**Pre-season testing.** The Season 2027 card names the testing dates, and the 2027 calendar opens with a Testing card above round 1. After each day, tap it for every driver's best lap and lap count. Testing from 2023 on is at the bottom of Past.",
+          "**More about every circuit.** The circuit sheet adds the lap length, top speed, altitude and first Grand Prix, what a pit stop costs under normal conditions, a VSC and a Safety Car, and whether the last races there had a Safety Car, a VSC or a red flag.",
+          "**Widgets for the winter break.** After the finale the widgets show the world champion with their team's colour and count down to the first race of 2027, instead of asking you to open the app.",
+          "**More room on iPad and the open iPhone Duo.** Predictions show a round's podium beside the table, Teams show the duel between a team's two drivers, and profiles put the Paddock Pass beside your season instead of one narrow column in the middle of the screen.",
+          "**Open your iPhone Duo and watch the pass.** Unfolding the phone sweeps the glare across the Paddock Pass foil.",
+          "**Pick your app icon.** Settings → App icon offers the logo in white, dark and blue, as a solid line or with the \"B\" drawn in dots like the circuits. On Android the new icon appears once you leave the app."
+        ],
+        "Changed": [
+          "**A new look, everywhere.** PlanB is redrawn in one quiet style: flat grey cards, the Geist typeface with mono captions and figures, and circuits drawn in dots. The race week card shows the circuit with a running dot, the countdown, the sessions and the circuit passport. Your accent colour is now the one signal on screen: the next session, the active tab, what is live. The widgets, the Live Activity, the Apple Watch app, the share cards and the Paddock Pass follow the same style.",
+          "**Your season at a glance.** The player profile shows every round of the season as a coloured square: gold for 11 points or more, orange for 5 to 10, white for a few points, dark for none. Rounds still to come are hatched, and the next one is underlined.",
+          "**Places gained, at a glance.** In race results, a chip next to each driver shows how many places they gained or lost from the grid.",
+          "**Share cards end in a ticket stub.** Every shared image now closes with a perforated stub carrying the PlanB name and address.",
+          "**The off-season on a map.** When the season is over, the chat card shows every circuit of the year on a dotted world map."
+        ],
+        "Fixed": [
+          "On the closed iPhone Duo, sheets no longer put their buttons under the status bar on the side.",
+          "On a half-open iPhone Duo, sheets move to one half of the screen instead of lying across the fold."
+        ],
+        "Removed": []
+      },
+      "apkUrl": "https://github.com/mbhusty/planb-releases/releases/download/v3.2.0/PlanB-android.apk",
+      "sizeBytes": 119293912,
+      "sha256": "4c5a662ed3130d439bc9a8b6fb686a2d0db7325c7eeb6fd13e91a9b0b65d9339",
+      "signingSha1": "e0582767e194f362f1c47aa4a4f7e80a0b6ce37b"
+    },
     {
       "version": "3.1.0",
       "versionCode": 67,
